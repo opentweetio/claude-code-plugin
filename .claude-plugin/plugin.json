@@ -12,7 +12,7 @@
   "repository": "https://github.com/opentweetio/claude-code-plugin",
   "license": "MIT",
   "keywords": ["x", "twitter", "linkedin", "bluesky", "social-media", "scheduling", "threads", "analytics"],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://opentweet.io/twitter-mcp-server",
   "supportUrl": "https://opentweet.io/help",
   "privacyPolicyUrl": "https://opentweet.io/privacy",
