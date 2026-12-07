@@ -1,14 +1,20 @@
 {
   "name": "opentweet",
-  "version": "1.0.0",
-  "description": "Manage your X/Twitter presence from Claude Code. Create tweets, schedule posts, manage evergreen queues, view analytics, and more.",
+  "displayName": "OpenTweet",
+  "version": "2.0.0",
+  "description": "Write, schedule, and publish posts and threads to X, LinkedIn, and Bluesky, and see what's working with your post analytics.",
   "author": {
     "name": "OpenTweet",
-    "email": "hello@opentweet.io",
+    "email": "support@opentweet.io",
     "url": "https://opentweet.io"
   },
-  "homepage": "https://opentweet.io/mcp",
+  "homepage": "https://opentweet.io/twitter-mcp-server",
   "repository": "https://github.com/opentweetio/claude-code-plugin",
   "license": "MIT",
-  "keywords": ["twitter", "x", "social-media", "scheduling", "analytics", "tweets", "mcp"]
+  "keywords": ["x", "twitter", "linkedin", "bluesky", "social-media", "scheduling", "threads", "analytics"],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://opentweet.io/twitter-mcp-server",
+  "supportUrl": "https://opentweet.io/help",
+  "privacyPolicyUrl": "https://opentweet.io/privacy",
+  "termsOfServiceUrl": "https://opentweet.io/tos"
 }

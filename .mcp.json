@@ -1,11 +1,8 @@
 {
   "mcpServers": {
     "opentweet": {
-      "command": "npx",
-      "args": ["-y", "@opentweet/mcp-server"],
-      "env": {
-        "OPENTWEET_API_KEY": "${OPENTWEET_API_KEY}"
-      }
+      "type": "http",
+      "url": "https://mcp.opentweet.io/mcp/claude"
     }
   }
 }

@@ -1,15 +1,12 @@
 ---
-description: Review and schedule your draft tweets
+description: Plan your drafts into a posting schedule
 argument-hint: [number of days to plan]
-allowed-tools: [opentweet_list_tweets, opentweet_get_analytics, opentweet_batch_schedule, opentweet_update_tweet]
 ---
 
-The user wants to review and schedule their draft tweets. Their input: $ARGUMENTS
+The user wants to schedule their drafts. Their input: $ARGUMENTS
 
-1. Fetch drafts with `opentweet_list_tweets` using `status: "draft"`.
-2. If no drafts exist, let the user know and suggest creating some.
-3. Get optimal posting times with `opentweet_get_analytics` using `type: "best_times"`.
-4. Present the drafts in a numbered list showing the text and category.
-5. Propose a schedule spreading tweets across the requested time period (default: 7 days) at optimal times.
-6. Ask the user to confirm or adjust the schedule.
-7. Once confirmed, use `opentweet_batch_schedule` to schedule all at once.
+1. Fetch drafts with `opentweet_list_tweets` and `status: "draft"`. If there are none, say so and offer to write some.
+2. Get good posting times with `opentweet_get_best_times`.
+3. Show the drafts as a numbered list and propose a schedule across the requested days (default 7) at those times.
+4. Ask the user to confirm or adjust.
+5. Once confirmed, schedule them in one call with `opentweet_batch_schedule`, then list what is scheduled and when.

@@ -1,27 +1,22 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "opentweet-claude-code-plugin",
-  "description": "Official OpenTweet plugin for Claude Code - manage your X/Twitter presence from AI",
+  "description": "Official OpenTweet plugin: schedule and publish posts to X, LinkedIn, and Bluesky from Claude.",
   "owner": {
     "name": "OpenTweet",
-    "email": "hello@opentweet.io"
-  },
-  "metadata": {
-    "description": "Official OpenTweet plugin for Claude Code - manage your X/Twitter presence from AI"
+    "email": "support@opentweet.io"
   },
   "plugins": [
     {
       "name": "opentweet",
       "source": "./",
-      "description": "Manage your X/Twitter presence from Claude Code. Create tweets, schedule posts, manage evergreen queues, view analytics, and more.",
-      "version": "1.0.0",
-      "author": {
-        "name": "OpenTweet"
-      },
-      "homepage": "https://opentweet.io/mcp",
+      "description": "Write, schedule, and publish posts and threads to X, LinkedIn, and Bluesky, and see what's working with your post analytics.",
+      "version": "2.0.0",
+      "author": { "name": "OpenTweet" },
+      "homepage": "https://opentweet.io/twitter-mcp-server",
       "repository": "https://github.com/opentweetio/claude-code-plugin",
       "license": "MIT",
-      "keywords": ["twitter", "x", "social-media", "scheduling", "analytics"],
+      "keywords": ["x", "twitter", "linkedin", "bluesky", "social-media", "scheduling"],
       "category": "social-media"
     }
   ]

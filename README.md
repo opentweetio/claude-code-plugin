@@ -1,58 +1,52 @@
-# OpenTweet Plugin for Claude Code
+# OpenTweet for Claude
 
-Manage your X/Twitter presence directly from Claude Code. Create tweets, schedule posts, manage evergreen queues, view analytics, and more.
+Write, schedule, and publish posts and threads to X, LinkedIn, and Bluesky from Claude, and see what's working with your post analytics. Works in Claude (web, desktop, mobile), Cowork, and Claude Code.
 
-## Installation
+## What's inside
 
-### From the OpenTweet marketplace
+- **Connector:** the hosted OpenTweet MCP server at `https://mcp.opentweet.io/mcp/claude`. You sign in with your OpenTweet account through OAuth on opentweet.io. No API key or X developer account is needed.
+- **Skills:**
+  - `get-started`: what OpenTweet can do and which accounts you have connected
+  - `schedule-posts`: drafts, scheduled posts, immediate posts, threads, and X Articles
+  - `manage-scheduled-posts`: review, edit, reschedule, publish, or delete queued posts
+  - `create-post-media`: attach images and videos from a link
+  - `review-performance`: top posts, follower growth, and best posting times
+- **Commands (Claude Code and Cowork):** `/opentweet:post`, `/opentweet:schedule`, `/opentweet:analytics`, `/opentweet:evergreen`
+
+## Install
+
+**Claude and Cowork:** find **OpenTweet** in the Claude Directory, add it, then connect OpenTweet under **Connectors** on the plugin's page and sign in.
+
+**Claude Code:**
 
 ```bash
-# Add the marketplace (one-time)
 /plugin marketplace add opentweetio/claude-code-plugin
-
-# Install the plugin
 /plugin install opentweet@opentweet-claude-code-plugin
 ```
 
-You'll be prompted for your OpenTweet API key during installation. Get one at [opentweet.io/developer](https://opentweet.io/developer).
-
-### Local development
-
-```bash
-claude --plugin-dir ./path/to/opentweet-claude-code-plugin
-```
-
-## Slash Commands
-
-| Command | Description |
-|---------|-------------|
-| `/opentweet:tweet <topic>` | Create and schedule a tweet |
-| `/opentweet:analytics [overview\|best-times\|tweets]` | View posting analytics and insights |
-| `/opentweet:schedule [days]` | Review and schedule draft tweets |
-| `/opentweet:evergreen [status\|add\|history]` | Manage your evergreen tweet queue |
-
-## Features
-
-- **19 MCP tools** for full Twitter/X management
-- **Smart scheduling** with optimal posting time suggestions
-- **Evergreen queue** management for automatic content recycling
-- **Multi-account support** for managing multiple X accounts
-- **Analytics** with posting stats, streaks, and engagement data
-
-## How It Works
-
-This plugin connects to the [OpenTweet](https://opentweet.io) API via the hosted MCP endpoint at `https://opentweet.io/mcp`. No local server or npm packages needed.
+Then run `/mcp`, pick **opentweet**, and sign in.
 
 ## Requirements
 
-- An [OpenTweet](https://opentweet.io) account with an active subscription
-- An API key from [opentweet.io/developer](https://opentweet.io/developer)
+An OpenTweet account ([opentweet.io](https://opentweet.io)) with an active plan or the 7-day free trial, and at least one connected X, LinkedIn, or Bluesky account.
 
-## Links
+## What it runs and sends
 
-- [OpenTweet](https://opentweet.io)
-- [API Documentation](https://opentweet.io/developer)
-- [MCP Server (npm)](https://www.npmjs.com/package/@opentweet/mcp-server)
+- The plugin runs no code on your computer. It has no hooks, scripts, or local servers.
+- The only network service it uses is the OpenTweet MCP server above. Claude sends it the requests you make, such as post text, schedules, and media links, and it returns your accounts, posts, and analytics.
+- Nothing is published unless you ask for it.
+- OpenTweet only accesses the accounts, posts, media, and analytics in your own workspace. You can revoke access at any time on [opentweet.io/developer](https://opentweet.io/developer).
+
+## Upgrading from 1.x
+
+Version 1.x ran the MCP server locally with `npx` and an `OPENTWEET_API_KEY`. Version 2.0 uses the hosted server with OAuth, so you can remove the API key from your environment. If you still want the local server, see [@opentweet/mcp-server](https://www.npmjs.com/package/@opentweet/mcp-server).
+
+## Support
+
+- Docs: [opentweet.io/twitter-mcp-server](https://opentweet.io/twitter-mcp-server)
+- Help: [opentweet.io/help](https://opentweet.io/help) or support@opentweet.io
+- Privacy: [opentweet.io/privacy](https://opentweet.io/privacy)
+- Terms: [opentweet.io/tos](https://opentweet.io/tos)
 
 ## License
 
