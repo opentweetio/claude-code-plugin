@@ -3,7 +3,7 @@ description: Draft, schedule, or publish a post or thread on X, LinkedIn, or Blu
 argument-hint: <topic or exact text>
 ---
 
-The user wants to create a post. Their input: $ARGUMENTS
+The user wants to create a post. Their input is the text after the command.
 
 1. Call `opentweet_get_account` to see which accounts are connected.
 2. If the input is a topic, draft 2 or 3 versions and let the user pick. If it is exact text, use it as is. Keep each post under the limit of every target network (X 280 for free accounts, Bluesky 300, LinkedIn 3,000). Use a thread (`opentweet_create_thread`) when the text needs several posts.

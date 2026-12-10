@@ -3,7 +3,7 @@ description: Plan your drafts into a posting schedule
 argument-hint: [number of days to plan]
 ---
 
-The user wants to schedule their drafts. Their input: $ARGUMENTS
+The user wants to schedule their drafts. Their input, if any, is the text after the command.
 
 1. Fetch drafts with `opentweet_list_tweets` and `status: "draft"`. If there are none, say so and offer to write some.
 2. Get good posting times with `opentweet_get_best_times`.

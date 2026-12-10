@@ -3,7 +3,7 @@ description: See how your posts and accounts are performing
 argument-hint: [overview|top-posts|growth|best-times]
 ---
 
-The user wants their analytics. Their input: $ARGUMENTS
+The user wants their analytics. Their input, if any, is the text after the command.
 
 - top-posts: `opentweet_get_top_posts` (sort by engagement unless the user says otherwise)
 - growth: `opentweet_get_profile_growth`
